@@ -50,4 +50,4 @@ Synthetic data only; I'll publish it here when it's ready.
 **AI** daily use of coding agents, with every change reviewed and tested
 
 ### Contact
-[LinkedIn]([https://www.linkedin.com/in/TUO-PROFILO](https://www.linkedin.com/in/riccardo-rabissoni-728a6670)) · CV on request
+[LinkedIn]([https://www.linkedin.com/in/riccardo-rabissoni-728a6670]) · CV on request
